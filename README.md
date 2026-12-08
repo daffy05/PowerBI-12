@@ -20,7 +20,8 @@ This project focuses on automobile data analysis using Microsoft Power BI. It in
 
 ## 📊 Dashboard Preview
 
-<img width="887" height="494" alt="Screenshot 2026-12-08 225222" src="https://github.com/user-attachments/assets/b2a531d3-6ae4-4b89-952e-cfe383b8ae49" />
+<img width="885" height="499" alt="Screenshot 2026-12-08 225742" src="https://github.com/user-attachments/assets/1157530b-e6c3-4d3a-a191-f8588a89f092" />
+
 
 ## 🧹 1. Data Cleaning and Transformation
 
